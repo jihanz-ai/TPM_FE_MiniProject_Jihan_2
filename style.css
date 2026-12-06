@@ -1,0 +1,168 @@
+:root {
+    --utama: #FF5C9A;
+    --gelap: #8A1C4A;
+    --muda: #FFE4EF;
+    --garis: #FFB6D2;
+    --teks: #5A2A3C;
+    --teks-pudar: #B07A8F;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Zen Kaku Gothic Antique', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #FFD6E8, #FF8FBF);
+}
+
+header {
+    display: flex;
+    justify-content: flex-end;
+    padding: 18px 96px 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 36px;
+}
+
+.card {
+    display: flex;
+    width: 900px;
+    background: var(--muda);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card-image {
+    width: 51%;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right;
+}
+
+.card-form {
+    width: 49%;
+    padding: 50px 72px;
+}
+
+.nav-btn {
+    color: var(--gelap);
+    border: 1px solid var(--gelap);
+    padding: 8px 14px;
+    font-size: 14px;
+    text-decoration: none;
+}
+h1 {
+    font-size: 29px;
+    font-weight: 500;
+    color: var(--gelap);
+    margin-bottom: 6px;
+}
+
+.highlight {
+    color: var(--utama);
+}
+
+.subtitle {
+    font-size: 10px;
+    color: var(--teks-pudar);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+form > label {
+    font-size: 10px;
+    color: var(--teks-pudar);
+    margin: 10px 0 4px;
+}
+
+input[type= "email"],
+input[type= "password"],
+input[type= "text"] {
+    height: 30px;
+    padding: 0 10px;
+    border: 1px solid var(--garis);
+    border-radius: 8px;
+    font-size: 9px;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.checkbox label {
+    font-size: 10px;
+    color: var(--teks-pudar);
+}
+
+.checkbox input {
+    accent-color: var(--utama);
+}
+
+.btn-primary {
+    margin-top: 18px;
+    height: 33px;
+    border: none;
+    border-radius: 8px;
+    background: var(--utama);
+    color:  white;
+    font-size: 9px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: var(--gelap);
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 28px 0 14px;
+    font-size: 8px;
+    color: var(--teks-pudar);
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--garis);
+
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.socials img {
+    width: 22px;
+}
+
+footer {
+    margin-top: 18px;
+    font-size: 10px;
+    color: var(--gelap);
+}
